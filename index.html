@@ -1,0 +1,596 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Winnie's Place in Kisii, Kenya — Taste of Home, Served with Love. Fresh Kenyan dishes, fast food, pizza, and warm family hospitality.">
+  <title>Winnie's Place | Kenyan Dishes, Fast Food &amp; Pizza in Kisii</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <!-- Sticky Top Navigation -->
+  <header class="site-header" id="site-header">
+    <nav class="navbar container" aria-label="Main Navigation">
+      <a href="#home" class="brand" aria-label="Winnie's Place Home">
+        <span class="brand-mark" aria-hidden="true">W</span>
+        <span class="brand-text">
+          <span class="brand-name">Winnie's Place</span>
+          <span class="brand-sub">Kisii, Kenya</span>
+        </span>
+      </a>
+
+      <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="nav-menu"
+        aria-label="Toggle navigation menu">
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About Us</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#gallery" class="nav-link">Gallery</a></li>
+          <li><a href="#book" class="nav-link">Book a Table</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#book" class="btn btn-primary nav-cta">Book a Table</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- 1. Home / Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero-bg" role="img"
+        aria-label="Freshly grilled Kenyan meat platter and warm dishes at Winnie's Place"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <span class="hero-badge">Kisii Town, St Jude Building (Ground Floor) &bull; Open Daily 8am &ndash; 10pm</span>
+        <h1 class="hero-title">Winnie's Place</h1>
+        <p class="hero-tagline">Taste of Home, Served with Love</p>
+        <p class="hero-description">
+          Authentic Kenyan classics, sizzling fast food, and oven-fresh pizzas prepared daily for family and friends in
+          Kisii.
+        </p>
+        <div class="hero-actions">
+          <a href="#menu" class="btn btn-primary btn-lg">View Menu</a>
+          <a href="#book" class="btn btn-outline-light btn-lg">Book a Table</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. About Us Section -->
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-media">
+          <div class="about-image-frame">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=900&q=80"
+              alt="Warm family dining atmosphere at Winnie's Place in Kisii" loading="lazy">
+          </div>
+          <div class="about-floating-card">
+            <span class="floating-number">100%</span>
+            <span class="floating-label">Freshly Prepared Daily in Kisii</span>
+          </div>
+        </div>
+
+        <div class="about-content">
+          <span class="section-eyebrow">About Us</span>
+          <h2 class="section-title">A Warm Family Table in the Heart of Kisii</h2>
+          <p class="about-lead">
+            Winnie's Place is a welcoming family restaurant in Kisii serving fresh Kenyan dishes and tasty fast food,
+            crafted with care at affordable prices and delivered with friendly service.
+          </p>
+          <p class="about-text">
+            Whether you are craving hot ugali and slow-simmered beef stew, smoky nyama choma with kachumbari, crispy
+            fried chicken and chips, or a cheesy pizza shared with loved ones, our kitchen brings everyone together
+            around hearty, honest food.
+          </p>
+
+          <div class="about-pillars">
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">&#127858;</div>
+              <div>
+                <h3>Fresh Kenyan Dishes</h3>
+                <p>Traditional recipes cooked from scratch using local market ingredients.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">&#127829;</div>
+              <div>
+                <h3>Fast Food &amp; Pizza</h3>
+                <p>Crisp chips, juicy burgers, smocha, and piping-hot pizzas made to order.</p>
+              </div>
+            </div>
+            <div class="pillar-card">
+              <div class="pillar-icon" aria-hidden="true">&#129309;</div>
+              <div>
+                <h3>Friendly &amp; Affordable</h3>
+                <p>Generous portions, honest Ksh prices, and warm Kenyan hospitality.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Menu</span>
+          <h2 class="section-title">Fresh Flavours for Every Craving</h2>
+          <p class="section-subtitle">
+            Browse our four signature kitchen sections &mdash; from traditional Kenyan favourites to quick bites,
+            stone-baked pizzas, and refreshing drinks.
+          </p>
+        </div>
+
+        <!-- Category Filter Tabs -->
+        <div class="menu-tabs" role="tablist" aria-label="Menu Categories">
+          <button type="button" class="menu-tab active" data-category="all" role="tab" aria-selected="true">All
+            Menu</button>
+          <button type="button" class="menu-tab" data-category="kenyan" role="tab" aria-selected="false">Kenyan
+            Dishes</button>
+          <button type="button" class="menu-tab" data-category="fastfood" role="tab" aria-selected="false">Fast
+            Food</button>
+          <button type="button" class="menu-tab" data-category="pizza" role="tab" aria-selected="false">Pizza</button>
+          <button type="button" class="menu-tab" data-category="drinks" role="tab" aria-selected="false">Drinks &amp;
+            Desserts</button>
+        </div>
+
+        <div class="menu-categories">
+          <!-- Category 1: Kenyan Dishes -->
+          <div class="menu-category-block" data-category-panel="kenyan">
+            <div class="category-heading">
+              <h3>Kenyan Dishes</h3>
+              <span class="category-count">6 Dishes</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Ugali &amp; Beef Stew</h4>
+                  <span class="price-tag">Ksh 350</span>
+                </div>
+                <p>Warm, freshly cooked white ugali paired with slow-simmered tender beef stew in rich tomato-onion
+                  gravy.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Pilau &amp; Kachumbari</h4>
+                  <span class="price-tag">Ksh 300</span>
+                </div>
+                <p>Fragrant spiced beef pilau rice infused with cardamom, cloves, and cumin, served with crisp fresh
+                  kachumbari.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Nyama Choma &amp; Ugali</h4>
+                  <span class="price-tag">Ksh 500</span>
+                </div>
+                <p>Smoky charcoal-grilled meat cuts lightly salted and flame-kissed, served hot with ugali and
+                  kachumbari.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Chapati &amp; Beef</h4>
+                  <span class="price-tag">Ksh 350</span>
+                </div>
+                <p>Soft, flaky golden-brown layered chapatis served with a hearty bowl of savoury Kenyan beef stew.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Githeri</h4>
+                  <span class="price-tag">Ksh 250</span>
+                </div>
+                <p>Wholesome traditional maize and beans simmered gently with onions, tomatoes, and fresh herbs.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Matumbo Fry</h4>
+                  <span class="price-tag">Ksh 400</span>
+                </div>
+                <p>Tender slow-cooked tripe pan-fried with caramelized onions, garlic, tomatoes, and fresh dhania.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 2: Fast Food -->
+          <div class="menu-category-block" data-category-panel="fastfood">
+            <div class="category-heading">
+              <h3>Fast Food</h3>
+              <span class="category-count">5 Items</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Chips Mayai</h4>
+                  <span class="price-tag">Ksh 250</span>
+                </div>
+                <p>Golden crispy fries folded inside a fluffy seasoned omelette, served hot with tangy tomato sauce.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Fried Chicken &amp; Chips</h4>
+                  <span class="price-tag">Ksh 450</span>
+                </div>
+                <p>Crunchy golden-fried spiced chicken served alongside a generous portion of hot seasoned chips.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Burger &amp; Chips</h4>
+                  <span class="price-tag">Ksh 500</span>
+                </div>
+                <p>Juicy grilled beef burger layered with cheese, crisp lettuce, tomato, and house sauce plus fries.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Sausages &amp; Chips</h4>
+                  <span class="price-tag">Ksh 300</span>
+                </div>
+                <p>Pan-seared savoury beef sausages served sizzling alongside crisp golden potato chips.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Smocha</h4>
+                  <span class="price-tag">Ksh 150</span>
+                </div>
+                <p>Kenya's favourite street wrap: smoky grilled smokie rolled in warm chapati with fresh kachumbari and
+                  sauces.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 3: Pizza -->
+          <div class="menu-category-block" data-category-panel="pizza">
+            <div class="category-heading">
+              <h3>Pizza</h3>
+              <span class="category-count">4 Pizzas</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Chicken Pizza (Medium)</h4>
+                  <span class="price-tag">Ksh 800</span>
+                </div>
+                <p>Hand-stretched crust topped with spiced grilled chicken, sweet bell peppers, red onions, and melted
+                  mozzarella.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Beef Pizza (Medium)</h4>
+                  <span class="price-tag">Ksh 750</span>
+                </div>
+                <p>Savoury seasoned minced beef layered over rich herb tomato sauce and golden bubbling mozzarella
+                  cheese.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Veggie Pizza (Medium)</h4>
+                  <span class="price-tag">Ksh 650</span>
+                </div>
+                <p>Colourful bell peppers, mushrooms, sweetcorn, onions, and black olives baked with melted mozzarella.
+                </p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Pepperoni Pizza (Large)</h4>
+                  <span class="price-tag">Ksh 1200</span>
+                </div>
+                <p>Generous family-size pizza loaded with crispy beef pepperoni slices, zesty tomato sauce, and extra
+                  cheese.</p>
+              </article>
+            </div>
+          </div>
+
+          <!-- Category 4: Drinks & Desserts -->
+          <div class="menu-category-block" data-category-panel="drinks">
+            <div class="category-heading">
+              <h3>Drinks &amp; Desserts</h3>
+              <span class="category-count">5 Items</span>
+            </div>
+            <div class="menu-grid">
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Soda</h4>
+                  <span class="price-tag">Ksh 100</span>
+                </div>
+                <p>Assorted ice-cold carbonated soft drinks served chilled straight from the cooler.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Fresh Mango Juice</h4>
+                  <span class="price-tag">Ksh 200</span>
+                </div>
+                <p>Thick, naturally sweet juice blended fresh from ripe, sun-kissed Kenyan mangoes.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Dawa</h4>
+                  <span class="price-tag">Ksh 250</span>
+                </div>
+                <p>Warming Kenyan classic brewed with crushed fresh ginger, zesty lemon, and pure natural honey.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Mandazi (3pcs)</h4>
+                  <span class="price-tag">Ksh 100</span>
+                </div>
+                <p>Three warm, pillowy East African doughnuts lightly spiced with cardamom and fried golden brown.</p>
+              </article>
+
+              <article class="menu-card">
+                <div class="menu-card-top">
+                  <h4>Ice Cream</h4>
+                  <span class="price-tag">Ksh 200</span>
+                </div>
+                <p>Creamy chilled scoops served in your choice of vanilla, chocolate, or strawberry.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Gallery Section -->
+    <section class="section gallery-section" id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Food Gallery</span>
+          <h2 class="section-title">Fresh From Our Kitchen</h2>
+          <p class="section-subtitle">
+            A taste of what awaits you at Winnie's Place &mdash; click any dish to take a closer look.
+          </p>
+        </div>
+
+        <div class="gallery-grid">
+          <figure class="gallery-item" data-caption="Charcoal-Grilled Nyama Choma Platter">
+            <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=80"
+              alt="Charcoal-grilled nyama choma meat platter with fries and fresh tomatoes" loading="lazy">
+            <figcaption>Charcoal-Grilled Nyama Choma</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-caption="Slow-Simmered Kenyan Beef Stew">
+            <img src="https://images.unsplash.com/photo-1534939561126-855b8675edd7?auto=format&fit=crop&w=800&q=80"
+              alt="Rich slow-simmered beef stew served in a warm clay bowl" loading="lazy">
+            <figcaption>Hearty Beef Stew</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-caption="Fragrant Spiced Pilau Bowl">
+            <img src="https://images.unsplash.com/photo-1563379091339-03b21ab4a4f8?auto=format&fit=crop&w=800&q=80"
+              alt="Fragrant spiced pilau rice topped with fresh herbs" loading="lazy">
+            <figcaption>Fragrant Spiced Pilau</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-caption="Pepperoni Pizza Fresh Out of the Oven">
+            <img src="https://images.unsplash.com/photo-1628840042765-356cda07504e?auto=format&fit=crop&w=800&q=80"
+              alt="Large pepperoni pizza with melted mozzarella cheese" loading="lazy">
+            <figcaption>Large Pepperoni Pizza</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-caption="Crispy Fried Chicken Basket">
+            <img src="https://images.unsplash.com/photo-1626645738196-c2a7c87a8f58?auto=format&fit=crop&w=800&q=80"
+              alt="Golden crispy fried chicken served with dipping sauce" loading="lazy">
+            <figcaption>Crispy Fried Chicken</figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-caption="Fresh Mango Juice &amp; House Burger">
+            <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+              alt="Double beef burger with melted cheese, lettuce, and tomato" loading="lazy">
+            <figcaption>Signature House Burger</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Book a Table Section -->
+    <section class="section booking-section" id="book">
+      <div class="container booking-grid">
+        <div class="booking-info">
+          <span class="section-eyebrow">Reservations</span>
+          <h2 class="section-title">Book a Table at Winnie's Place</h2>
+          <p class="booking-copy">
+            Planning a family lunch, birthday dinner, or casual evening hangout in Kisii? Reserve your table ahead of
+            time and we will have your spot ready.
+          </p>
+
+          <ul class="booking-highlights">
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <span>Cozy family booths &amp; group seating available</span>
+            </li>
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <span>Open every day: Mon &ndash; Sun, 8am &ndash; 10pm</span>
+            </li>
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              <span>Quick confirmation by phone or WhatsApp</span>
+            </li>
+          </ul>
+
+          <div class="booking-preview-image">
+            <img src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?auto=format&fit=crop&w=700&q=80"
+              alt="Fresh mango juice served cold at Winnie's Place" loading="lazy">
+          </div>
+        </div>
+
+        <div class="booking-card">
+          <h3>Reserve Your Spot</h3>
+          <p class="booking-form-note">Fill in your details below and we'll confirm shortly.</p>
+
+          <form id="booking-form" class="booking-form" novalidate>
+            <div class="form-group">
+              <label for="guest-name">Name</label>
+              <input type="text" id="guest-name" name="name" placeholder="e.g. Grace Moraa" required
+                autocomplete="name">
+            </div>
+
+            <div class="form-group">
+              <label for="guest-phone">Phone</label>
+              <input type="tel" id="guest-phone" name="phone" placeholder="e.g. 0791928190" required autocomplete="tel">
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="booking-date">Date</label>
+                <input type="date" id="booking-date" name="date" required>
+              </div>
+
+              <div class="form-group">
+                <label for="booking-time">Time</label>
+                <input type="time" id="booking-time" name="time" min="08:00" max="22:00" value="13:00" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="guest-count">Number of People</label>
+              <input type="number" id="guest-count" name="people" min="1" max="30" value="2" required>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block btn-lg">Book Now</button>
+
+            <div id="booking-feedback" class="booking-feedback" role="status" aria-live="polite" hidden></div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Visit or Order</span>
+          <h2 class="section-title">Find Us in Kisii Town</h2>
+          <p class="section-subtitle">
+            Dine in with family or place a quick takeaway order directly on WhatsApp.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">&#128205;</div>
+            <h3>Location</h3>
+            <p>Kisii Town, St Jude Building</p>
+            <span class="contact-meta">Ground Floor &bull; Kisii County, Kenya</span>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">&#128222;</div>
+            <h3>Phone</h3>
+            <p><a href="tel:+254791928190" class="contact-link">0791928190</a></p>
+            <span class="contact-meta">Call for table inquiries &amp; takeaway</span>
+          </div>
+
+          <div class="contact-card">
+            <div class="contact-icon" aria-hidden="true">&#128338;</div>
+            <h3>Opening Hours</h3>
+            <p>Mon - Sun, 8am - 10pm</p>
+            <span class="contact-meta">Breakfast, Lunch &amp; Dinner daily</span>
+          </div>
+        </div>
+
+        <div class="whatsapp-banner">
+          <div class="whatsapp-banner-text">
+            <h3>Hungry Now? Order via WhatsApp</h3>
+            <p>Send us your order for Kenyan dishes, fast food, or pizza and pick up hot in minutes.</p>
+          </div>
+          <a id="whatsapp-order-btn"
+            href="https://wa.me/254791928190?text=Hello%20Winnie's%20Place!%20I%20would%20like%20to%20place%20an%20order."
+            target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-lg">
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" fill="currentColor">
+              <path
+                d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.76 14.01c-.24.68-1.39 1.3-1.92 1.38-.49.07-1.12.1-1.8-.11-.42-.13-.95-.31-1.64-.61-2.88-1.24-4.76-4.13-4.9-4.32-.14-.19-1.17-1.56-1.17-2.97s.74-2.11 1.01-2.4c.26-.29.58-.36.77-.36.19 0 .39 0 .56.01.18.01.42-.07.66.5.24.58.82 2 .89 2.14.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.58.17.29.74 1.22 1.59 1.98 1.09.97 2.01 1.27 2.3 1.42.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.94.29.14.48.22.55.34.07.12.07.7-.17 1.38z" />
+            </svg>
+            WhatsApp Order
+          </a>
+        </div>
+
+        <div id="whatsapp-welcome" class="whatsapp-welcome" role="status" aria-live="polite" hidden>
+          <strong>Karibu to Winnie's Place!</strong>
+          <span>Thank you for messaging us on WhatsApp for your order. Our family team at St Jude Building (Ground
+            Floor) will welcome you and confirm your meal shortly!</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand footer-brand-link">
+          <span class="brand-mark" aria-hidden="true">W</span>
+          <span class="brand-text">
+            <span class="brand-name">Winnie's Place</span>
+            <span class="brand-sub">Kisii, Kenya</span>
+          </span>
+        </a>
+        <p class="footer-tagline">Taste of Home, Served with Love. Fresh Kenyan dishes, fast food, and pizza in Kisii
+          Town.</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#book">Book a Table</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-hours">
+        <h4>Opening Hours</h4>
+        <p class="hours-highlight">Mon - Sun, 8am - 10pm</p>
+        <p>Kisii Town, St Jude Building, Ground Floor</p>
+        <p>Phone: <a href="tel:+254791928190">0791928190</a></p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="current-year">2026</span> Winnie's Place, Kisii. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Gallery Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Food Photo Preview" hidden>
+    <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image preview">&times;</button>
+    <div class="lightbox-content">
+      <img id="lightbox-img" src="" alt="">
+      <p id="lightbox-caption"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
